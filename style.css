@@ -6,7 +6,7 @@
 }
 
 body {
-  background-color: #e4e0e0;
+  background-color: #ececec;
 }
 
 header {
@@ -61,23 +61,23 @@ header {
   height: 100vh;
   position: relative;
   overflow: hidden;
-  background-color: rgba(5, 4, 4, 0.7);
+  background-color: #000;
   z-index: 1;
 }
 
 .hero-bg {
   position: absolute;
-  inset: 0;
+  width: 100%;
   background-color: rgba(0, 0, 0, 0.7);
-  opacity: 0.1;
   z-index: 1;
 }
 
 .hero-bg img {
-  opacity: 0.7;
   width: 100%;
   height: 100%;
   object-fit: cover;
+  background-color: #000;
+  opacity: 0.1;
 }
 
 .hero {
@@ -271,6 +271,9 @@ header {
   display: flex;
   gap: 60px;
   padding-top: 20px;
+  align-items: center;
+  position: relative;
+  justify-content: space-between;
 }
 .coffee-images {
   display: flex;
@@ -278,6 +281,7 @@ header {
   align-items: center;
   gap: 20px;
   padding: 10px 0;
+  position: relative;
 }
 
 .coffee-images > div:first-child {
@@ -294,11 +298,33 @@ header {
   border-radius: 10px;
 }
 
-.coffee-image img {
-  height: 380px;
-  width: 290px;
-  object-fit: cover;
-  margin-top: 30px;
+.coffee-image  {
+  display: flex;
+  position: absolute;
+  align-items: center;
+  margin-top: 140px;
+  left: 250px;
+}
+
+.first-img{
+   position: absolute;
+  left: 306px;
+   width: 200px;
+}
+
+.middle-img{
+  position: absolute;
+  left: 240px;
+  z-index: 4;
+  width: 220px;
+  height: 340px;
+  bottom: -140px;
+}
+
+.first-img3{
+   position: absolute;
+  left: 200px;
+   width: 200px;
 }
 
 .coffee-para {
@@ -333,6 +359,7 @@ header {
   flex-flow: row-reverse;
   padding: 10px 0;
   gap: 6px;
+  position: relative;
 }
 
 .coffee-images1 > div:first-child {
@@ -656,6 +683,18 @@ header {
   margin: 10px 0;
 }
 
+.date{
+  display: flex;
+  flex-direction: row;
+  gap: 14px;
+  align-items: center;
+}
+
+.date span{
+  display: inline-flex;
+  gap: 4px;
+}
+
 .blog-para {
   font-size: 16px;
   margin: 20px 0;
@@ -759,12 +798,15 @@ header {
   height: 100%;
   z-index: -1;
   overflow: hidden;
+  background-color: #000;
 }
 
 .footer-bg img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  background-color: #000;
+  opacity: 0.3;
 }
 
 .footer-card1,
@@ -801,6 +843,9 @@ header {
 
 .footer-card2 ul{
   list-style: none;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.8;
 }
 
 .footer-contacts{
